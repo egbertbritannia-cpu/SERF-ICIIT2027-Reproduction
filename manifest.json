@@ -1,0 +1,13 @@
+{
+  "status": "PUBLIC_OFFLINE_VERIFICATION_PACKAGE",
+  "protocol_hash": "915dab38ce00be115228f95dadd92efb21729ea202b1c13a5f7e02dc9d59c878",
+  "results_archive_sha256": "d84af26a2d6a56f30f2cc9699d52dd8466e85f7e177ccbb7c1cefdea5bc7c61a",
+  "contains_weights": false,
+  "files": {
+    "results.zip": "d84af26a2d6a56f30f2cc9699d52dd8466e85f7e177ccbb7c1cefdea5bc7c61a",
+    "reproduce.py": "5256338781fd22b93b973f04ab98bfb02056b58dd793129ad8fdf3a788c1e0df",
+    "prepare_data.py": "3d59a5df52f57e465f9a6dad8891ca7149ec950dba42a1f6e770178a98ea20af",
+    "code/serf_k1_suite.py": "32acc210719f67d4cf8eb209fd8da61d8c70dd35884151bf7be00e13774e363f",
+    "data/promise_exp.csv": "f1786d5fc1da6714d0c4886727d98668d707f865dc8dde3988eb735711dab0b5"
+  }
+}
